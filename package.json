@@ -1,0 +1,5 @@
+{
+  "name": "kp_nest_a",
+  "private": true,
+  "dependencies": { "@xvpn/grpc-a": "1.0.0", "@xvpn/grpc-b": "1.0.0", "@xvpn/grpc-c": "1.0.0" }
+}
